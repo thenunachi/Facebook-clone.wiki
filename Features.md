@@ -12,6 +12,7 @@
 * All users can view the comments on a post.
 
 ## Chat
+* Logged in users be able to chat with friends.
 ## Following
 * Logged in users can follow and unfollow other users.
 
