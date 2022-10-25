@@ -48,22 +48,22 @@
 >       * I should be able to delete the comment for that post.
 
 #Chat
-##Create
+## Create
 >  * As a user I want to be able to chat with my friends.
 >     *When I am on a /home page:
 >        *I should be able to chat with my friends in messenger.
 
-##Read
+## Read
 > * As a user I want to see all chats with my friends.
 >     *When I am on a /home page:
 >        *I should be able see all chats with my friends in messenger.
 
-##Update
+## Update
 > * As a user I would like to update the replies in chat.
 >     *When I am on a /home page:
 >        *I should be able to update the chat with my friends in messenger.
 
-##Delete
+## Delete
  > * As a user I would like to delete the replies that I made in chat.
 >     *When I am on a /home page:
 >        *I should be able to delete the reply  in messenger.
