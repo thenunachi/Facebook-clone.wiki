@@ -47,26 +47,11 @@
 >    * When I am on a /home/:postId page:
 >       * I should be able to delete the comment for that post.
 
-# Chat
-## Create
->  * As a user I want to be able to chat with my friends.
->     *When I am on a /home page:
->        *I should be able to chat with my friends in messenger.
 
-## Read
-> * As a user I want to see all chats with my friends.
->     *When I am on a /home page:
->        *I should be able see all chats with my friends in messenger.
-
-## Update
-> * As a user I would like to update the replies in chat.
->     *When I am on a /home page:
->        *I should be able to update the chat with my friends in messenger.
-
-## Delete
- > * As a user I would like to delete the replies that I made in chat.
->     *When I am on a /home page:
->        *I should be able to delete the reply  in messenger.
 
 ##  Follwers
+* As a user I want to be able to follow other users.
+
+## Likes
+* As a user I want to be able to like and dislike posts.
 
