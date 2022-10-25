@@ -47,7 +47,7 @@
 >    * When I am on a /home/:postId page:
 >       * I should be able to delete the comment for that post.
 
-#Chat
+# Chat
 ## Create
 >  * As a user I want to be able to chat with my friends.
 >     *When I am on a /home page:
