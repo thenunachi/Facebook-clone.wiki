@@ -26,8 +26,7 @@
 ## Comment
 ![image](https://user-images.githubusercontent.com/64111530/197654284-fbe01adb-f73a-4ba8-892f-9a9c50c66cea.png)
 
-## Chat
-![image](https://user-images.githubusercontent.com/64111530/197654665-f747c0d9-dfb1-4175-87c9-4af652879fc4.png)
+
 
 ## Follow
 ![image](https://user-images.githubusercontent.com/64111530/197654535-7eddfdd9-7222-430d-ae5e-4bd3fa71e37f.png)
