@@ -44,7 +44,7 @@
 
 ## Edit a post
 ### Request
-* URL: /api/posts
+* URL: /api/posts/:id
 * Methods: PUT
 * Header:
     * Content-Type: application/json
@@ -65,6 +65,61 @@
     * Content-Type: application/json
   * Status Code: 200
   * Body:  {
+  "message": "Successfully deleted",
+  "statusCode": 200
+}
+
+# Comments
+## Get all comments for posts 
+### Request
+* Require Authentication: True
+* URL: /api/posts/:postId/comments
+* Methods: GET
+* Body: None
+### Response
+* Header:
+    * Content-Type: application/json
+* Status Code: 200
+* Body:{Comments:[{postId,longText_comments}]}
+
+## Create a comment
+### Request
+* Require Authentication: True
+* URL: /api/posts/:postId/comments
+* Methods: POST
+* Body: {userId,postId,longText_comments}
+
+### Response
+* Header:
+    * Content-Type: application/json
+* Status Code: 200
+* Body:{Comments:[{userId,postId,longText_comments}]}
+
+## Edit comment 
+### Request
+* Require Authentication: True
+* URL: /api/comments/:commentsId
+* Methods: PUT
+* Body: {userId,postId,longText_comments}
+
+### Response
+* Header:
+    * Content-Type: application/json
+* Status Code: 200
+* Body:{Comments:[{userId,postId,longText_comments}]}
+
+## Delete a comment
+### Request
+* Require Authentication: True
+* URL /api/reviews/:review_id
+* Methods: DELETE
+* Body: None
+
+## Response
+* Header:
+  * Content-Type: application/json
+* Status Code: 200
+* Body:{
   "message": "Successfully deleted",
   "statusCode": 200
 }
