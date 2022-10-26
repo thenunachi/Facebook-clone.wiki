@@ -111,7 +111,7 @@
 ## Delete a comment
 ### Request
 * Require Authentication: True
-* URL /api/reviews/:review_id
+* URL /api/comments/:comments_id
 * Methods: DELETE
 * Body: None
 
