@@ -16,7 +16,7 @@
 }
 ]}
 
-## Get product by ownerId
+## Get post by ownerId
 ### Request
  * URL:/api/posts/:ownerId 
  * Methods: GET
