@@ -18,7 +18,7 @@
 
 ## Get post by ownerId
 ### Request
- * URL:/api/posts/:ownerId 
+ * URL:/api/user/:userId/posts
  * Methods: GET
 ### Response
   * Header:
@@ -31,7 +31,7 @@
 
 ## Create a post
 ### Request
-* URL: /api/posts
+* URL: /api/user/:userId/posts
 * Methods: POST
 * Header:
     * Content-Type: application/json
@@ -44,7 +44,7 @@
 
 ## Edit a post
 ### Request
-* URL: /api/posts/:id
+* URL: /api/user/:userId/posts/:postId
 * Methods: PUT
 * Header:
     * Content-Type: application/json
@@ -57,7 +57,7 @@
 
 ## Delete a post
 ### Request
-* URL: /api/posts/:id
+* URL: /api/posts/postId
 * Methods: DELETE
 
 ### Response
@@ -73,7 +73,7 @@
 ## Get all comments for posts 
 ### Request
 * Require Authentication: True
-* URL: /api/posts/:postId/comments
+* URL: /api/user/:userId/posts/postId/comments
 * Methods: GET
 * Body: None
 ### Response
@@ -85,7 +85,7 @@
 ## Create a comment
 ### Request
 * Require Authentication: True
-* URL: /api/posts/:postId/comments
+* URL: /api/user/:userId/posts/postId/comments
 * Methods: POST
 * Body: {userId,postId,longText_comments}
 
@@ -98,7 +98,7 @@
 ## Edit comment 
 ### Request
 * Require Authentication: True
-* URL: /api/comments/:commentsId
+* URL: /api/user/:userId/posts/postId/comments/:commentId
 * Methods: PUT
 * Body: {userId,postId,longText_comments}
 
