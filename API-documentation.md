@@ -57,7 +57,7 @@
 
 ## Delete a post
 ### Request
-* URL: /api/posts/postId
+* URL: /api/user/:userId/posts/:postId
 * Methods: DELETE
 
 ### Response
