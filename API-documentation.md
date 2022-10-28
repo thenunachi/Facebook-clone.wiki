@@ -111,7 +111,7 @@
 ## Delete a comment
 ### Request
 * Require Authentication: True
-* URL /api/comments/:comments_id
+* URL /api/user/:userId/posts/postId/comments/:commentId
 * Methods: DELETE
 * Body: None
 
