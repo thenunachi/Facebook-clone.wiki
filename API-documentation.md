@@ -98,7 +98,7 @@
 ## Edit comment 
 ### Request
 * Require Authentication: True
-* URL: /api/user/:userId/posts/postId/comments/:commentId
+* URL: /api/comments/:commentId
 * Methods: PUT
 * Body: {userId,postId,longText_comments}
 
@@ -111,7 +111,7 @@
 ## Delete a comment
 ### Request
 * Require Authentication: True
-* URL /api/user/:userId/posts/postId/comments/:commentId
+* URL /api/comments/:commentId
 * Methods: DELETE
 * Body: None
 
