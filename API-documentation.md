@@ -85,7 +85,7 @@
 ## Create a comment
 ### Request
 * Require Authentication: True
-* URL: /api/user/:userId/posts/postId/comments
+* URL: /api/posts/postId/comments
 * Methods: POST
 * Body: {userId,postId,longText_comments}
 
