@@ -1,4 +1,4 @@
-store={
+``store={
  session: {
         user: {
             id,
